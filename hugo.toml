@@ -88,7 +88,7 @@ outputs.home = ["HTML", "RSS", "JSON"]
     languageName = "English"
     title = "Sylvestre KOOK"
     [languages.en.params]
-      description = "Personal site of Sylvestre Kook — Finance, Technology, and Christianity."
+      description = "Personal site of Sylvestre Kook — Finance, Technology, and Christianity. Analytical writing on probability-based decision-making, AI tools, attention stewardship, and faith-driven living."
     [[languages.en.menu.main]]
       name = "Blog"
       url = "/blog/"
@@ -109,3 +109,7 @@ outputs.home = ["HTML", "RSS", "JSON"]
       name = "About"
       url = "/about/"
       weight = 50
+    [[languages.en.menu.main]]
+      name = "RSS"
+      url = "/index.xml"
+      weight = 60
