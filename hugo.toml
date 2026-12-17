@@ -61,16 +61,17 @@ outputs.home = ["HTML", "RSS", "JSON"]
   ShowToc = true
   TocOpen = false
   ShowRssButtonInSectionTermList = true
+  mainSections = ["blog"]
   images = ["<REDACTED_SECRET>"]
   [params.homeInfoParams]
     Title = "Sylvestre KOOK"
-    Content = "Writing on **Finance**, **Technology**, and **Christianity** — analytical, professional, and faith-driven."
+    Content = "Writing on **Finance**, **Technology**, and **Christianity** — analytical, professional, and faith-driven.\n\nStart here: [Articles](/blog/) · [Categories](/categories/) · [About](/about/) · [RSS feed](/index.xml) — or browse the latest below."
   [params.socialIcons]
     x = { url = "https://x.com/SylvestreKook" }
     linkedin = { url = "https://www.linkedin.com/in/sylvestrekook/" }
     instagram = { url = "https://www.instagram.com/sylvestrekook/" }
   [params.profileMode]
-    enabled = true
+    enabled = false
     title = "Sylvestre KOOK"
     subtitle = "Writing on **Finance**, **Technology**, and **Christianity** — analytical, professional, and faith-driven."
     buttons = [

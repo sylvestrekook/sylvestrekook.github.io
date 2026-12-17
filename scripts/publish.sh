@@ -15,7 +15,7 @@ CATEGORY="${3:-General}"
 TAGS="${4:-}"
 DATE="$(date -u +%Y-%m-%dT%H:%M:%S%z)"
 
-FILE="content/blog/${SLUG}.md"
+FILE="content/en/blog/${SLUG}.md"
 if [[ -f "$FILE" ]]; then echo "exists: $FILE (edit it directly, then: git add -A && git commit -m \"update: $SLUG\" && git push)"; exit 1; fi
 
 # Build tags array line
