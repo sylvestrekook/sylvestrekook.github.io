@@ -15,7 +15,7 @@ cover:
 
 When people talk about AI, a common fear comes up: will computers soon replace skilled workers in areas like health, law and banking? In lending, something a little different is happening. As computers get faster at the easy cases, experienced people are becoming more important, not less.
 
-A credit assessor is the person who looks at a loan application and decides whether the borrower can comfortably pay the money back. Some cases are simple. Think of a full-time worker with one regular payslip and few bills. Clear rules and computer checks already do most of the work here, and the speed helps everyone.
+A credit assessor is the person who looks at a loan application and decides whether the borrower can comfortably pay the money back. Some cases are simple. Think of a full-time worker with one regular payslip. Clear rules and computer checks already do most of the work here, and the speed helps everyone.
 
 ## Where the computer stops and people step in
 
@@ -23,9 +23,9 @@ Real life is often messier. Picture a self-employed person who runs two small bu
 
 On paper, their two sets of accounts might not match. A quick question about when sales were recorded can clear that up. Or one year's profit might look high only because they sold some equipment once. That money will not come again next year.
 
-Knowing which questions to ask comes from experience. It is not something you learn from a rulebook. It builds up over years of looking at real cases.
+Knowing which questions to ask comes from experience. It is not something you learn from a credit policy. It builds up over years of looking at real cases.
 
-Think of a modern car. The warning lights on the dashboard tell you about clear problems, like low fuel or an overheating engine. But a good mechanic still listens for a small, odd sound that no warning light can pick up.
+Think of a car mechanic. The warning lights on the dashboard tell you about clear problems, like low fuel or an overheating engine. But a good mechanic still listens for a small, odd sound that no warning light can pick up.
 
 AI in lending works in a similar way. It can be right almost every time on ordinary applications, then miss the rare case that does not fit the usual pattern. In lending, one missed detail can mean a fair application is turned down, or someone is given a loan they cannot afford.
 
@@ -52,10 +52,6 @@ Three habits help you get ready:
 3. **Build skills that last.** Short online gigs that rate AI answers can pay well for a while, but they can stop suddenly when the tools change. Knowing how to test, record and check decisions within the rules stays useful much longer.
 
 Being new to a policy can also be a strength. People who have followed a rule for years often stop noticing its unclear parts. A fresh pair of eyes quickly spots confusing wording and hidden exceptions. That is exactly where good test cases come from.
-
-## How to start small
-
-You do not need a big career plan this week. When a rule confuses you, or a case sits right on the line, jot down a short note about the general lesson. Leave out customer details and internal wording, and keep the note inside systems your employer has approved. You could also write a short checklist using a few made-up cases. And treat AI as a helpful assistant whose work you always check, not as the final word.
 
 Simple checks will keep getting faster. The people who will always be needed are the ones who know what the right decision is when a case gets complicated, and who can clearly explain why.
 
